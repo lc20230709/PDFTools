@@ -88,7 +88,7 @@ For remote processing, deletion immediately after processing, after download or 
 
 Sources: [iLovePDF security](https://www.ilovepdf.com/help/security), [PDF24 privacy](https://www.pdf24.org/en/privacy-policy.html), [PDF24 analyze](https://tools.pdf24.org/en/analyze-pdf), [PDF24 protect](https://tools.pdf24.org/en/protect-pdf), [PDF2Go privacy](https://www.pdf2go.com/privacy), [DocFly security](https://www.docfly.com/security), [BentoPDF privacy](https://www.bentopdf.com/privacy), [Xodo tool privacy](https://xodo.com/tool-privacy).
 
-## 4. PDFMasterIsHere: scope of the operator's privacy claim
+## 4. [PDFMasterIsHere](https://pdfmasterishere.com/): scope of the operator's privacy claim
 
 The maintainer's source-code review of the Free processing and workspace lifecycle confirms that ordinary workspace documents and completed results are kept in the user's browser, including local browser storage for restored workspaces. Free is not a hosted document-storage service. Tools explicitly marked browser-only do not use the server processing endpoint; other tools upload inputs to temporary server job directories for processing.
 
