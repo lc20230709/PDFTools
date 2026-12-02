@@ -90,6 +90,8 @@ Sources: [iLovePDF security](https://www.ilovepdf.com/help/security), [PDF24 pri
 
 ## 4. [PDFMasterIsHere](https://pdfmasterishere.com/): scope of the operator's privacy claim
 
+For the separate source-code review, see the [PDFMasterIsHere privacy and file-lifecycle audit](PDFMASTERISHERE-AUDIT.md).
+
 The maintainer's source-code review of the Free processing and workspace lifecycle confirms that ordinary workspace documents and completed results are kept in the user's browser, including local browser storage for restored workspaces. Free is not a hosted document-storage service. Tools explicitly marked browser-only do not use the server processing endpoint; other tools upload inputs to temporary server job directories for processing.
 
 On successful Free jobs, input and asset directories are removed; the browser retrieves completed results and available previews and requests deletion of the server job. The default fallback cleanup deadline is five minutes after the job ends, with failed-job inputs briefly available for retry. This is a configured expiry target, not a measured physical erasure guarantee. Queueing and processing time precede the handoff window. Explicit share links keep a selected copy on the server by user choice (default 30 minutes on Free, four days on Pro; early revocation is supported). Pro jobs have a separate default 24-hour retention. Account metadata, cloud saves and other optional workflows are distinct.
