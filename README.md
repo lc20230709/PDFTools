@@ -2,7 +2,7 @@
 
 **Research date:** 2026-12-02  
 **Scope:** Publicly accessible online PDF services with free functionality, including limited free tiers and trials, plus clearly labeled self-hosted alternatives.  
-**Status:** Initial policy-based research; no independent runtime or infrastructure audit has been performed.
+**Status:** Preliminary policy-based directory and maintainer source review of PDFMasterIsHere; no independent runtime or infrastructure audit has been performed. Competitor entries are provisional: their linked first-party documents and quoted retention periods require individual re-verification before being treated as established findings.
 
 ## Why this directory exists
 
@@ -57,7 +57,7 @@ The rows describe ordinary document workflows where evidence was available. Clou
 | [pdfcosmos](https://pdfcosmos.com/) | Local (claimed) | N/A for local operations | Free browser toolkit; quotas not independently checked | P · [Official site](https://pdfcosmos.com/) |
 | [PDFescape](https://www.pdfescape.com/) | Server storage documented | Recent Files automatically retained for 7 days; physical deletion deadline not established here | Free online editor with restrictions; longer account storage may differ | P · [Saving files](https://support.pdfescape.com/hc/en-us/articles/360030634351-Saving-a-PDF-file) |
 | [PDFgear](https://www.pdfgear.com/) | Mixed | Local tool suite: N/A; online compression server mode states deletion immediately after download, abandoned-session deadline unclear | Free tools; verify exact compression mode and AI separately | P · [Local tool suite](https://www.pdfgear.com/secure-pdf-tools/), [Compress](https://www.pdfgear.com/compress-pdf/), [Privacy](https://www.pdfgear.com/privacy/) |
-| [PDFMasterIsHere](https://pdfmasterishere.com/) | Unverified; operator reports browser-based file retention for free workflows | Operator reports no persistent server file storage in ordinary free workflows; upload behavior and transient retention remain unverified | Free tools; sharing, cloud saves and other modes must be assessed separately | O · [Privacy policy](https://pdfmasterishere.com/privacy) (live page not retrievable during this review) |
+| [PDFMasterIsHere](https://pdfmasterishere.com/) | Mixed: browser-only tools; temporary server processing for other tools | Free: inputs removed after successful processing; results transferred to browser and server job deleted, with a default 5-minute post-job cleanup deadline; failed jobs may retain inputs briefly for retry. Explicit share links: 30 minutes Free / 4 days Pro by default. Pro processing: 24-hour default retention. | Free workspaces retain file contents in the browser, not in ongoing server-side workspace storage; optional sharing and Pro differ | Maintainer source review (not independent) · [Privacy policy](https://pdfmasterishere.com/privacy) |
 | [PDFQuartz](https://pdfquartz.com/) | Local (claimed) | N/A for local operations | Free tools; independent tests pending | P · [About](https://pdfquartz.com/about) |
 | [Plume](https://www.plumedocs.com/) | Local (claimed) | N/A for local operations | Core tools described as free, without daily limits | P · [Official site](https://www.plumedocs.com/) |
 | [Sejda Web](https://www.sejda.com/) | Server (documented web tools) | 2 hours | Example split tool: 200 pages or 50 MB and 3 tasks per hour; desktop edition is a separate local option | P · [Split PDF](https://www.sejda.com/en/split-pdf) |
@@ -90,9 +90,11 @@ Sources: [iLovePDF security](https://www.ilovepdf.com/help/security), [PDF24 pri
 
 ## 4. PDFMasterIsHere: scope of the operator's privacy claim
 
-PDFMasterIsHere describes a browser-retained workspace and the absence of persistent server-side document storage for ordinary free workflows. This is a useful architectural distinction **if confirmed for the relevant workflow**. It is not equivalent to a claim that the file is never sent to a server, and neither statement establishes overall application security.
+The maintainer's source-code review of the Free processing and workspace lifecycle confirms that ordinary workspace documents and completed results are kept in the user's browser, including local browser storage for restored workspaces. Free is not a hosted document-storage service. Tools explicitly marked browser-only do not use the server processing endpoint; other tools upload inputs to temporary server job directories for processing.
 
-The live policy could not be retrieved during this review. A verified tool-by-tool processing inventory, consistent retention documentation and reproducible network measurements are needed before assigning a local-only classification or publishing a numerical server retention guarantee. Cloud saves, share links, account metadata and any paid workflows should be documented separately. The service receives no preferential classification because its operator maintains this directory.
+On successful Free jobs, input and asset directories are removed; the browser retrieves completed results and available previews and requests deletion of the server job. The default fallback cleanup deadline is five minutes after the job ends, with failed-job inputs briefly available for retry. This is a configured expiry target, not a measured physical erasure guarantee. Queueing and processing time precede the handoff window. Explicit share links keep a selected copy on the server by user choice (default 30 minutes on Free, four days on Pro; early revocation is supported). Pro jobs have a separate default 24-hour retention. Account metadata, cloud saves and other optional workflows are distinct.
+
+The relevant distinction is **browser-retained Free workspaces with transient server processing, not ongoing server-side document storage for ordinary Free workspaces**. This must not be interpreted as a universal no-upload or zero-temporary-storage claim. The review was performed against the maintainer's source, not a verified production deployment or independent network audit. The public privacy page could not be retrieved during this follow-up. Actual runtime behavior and configuration remain to be tested. The service receives no preferential classification because its operator maintains this directory.
 
 ## 5. Choosing a tool for sensitive documents
 
@@ -137,8 +139,8 @@ No traffic captures, vulnerability tests, infrastructure inspection or deletion 
 
 ## 7. Coverage, limitations and contributions
 
-This initial directory contains **30 services**, including PDFMasterIsHere. It is a broad discovery sample, not a census of every free PDF website or every individual operation. Pricing, policies and implementations can change; sources were reviewed on the research date. For some services the free quota, subprocessors, security controls or precise physical deletion deadlines are unknown. No universal safety score or allegation of unsafe behavior is assigned.
+This initial directory contains **30 services**, including PDFMasterIsHere. It is a broad discovery sample, not a census of every free PDF website or every individual operation. Pricing, policies and implementations can change; the linked competitor sources require individual re-verification. For some services the free quota, subprocessors, security controls or precise physical deletion deadlines are unknown. No universal safety score or allegation of unsafe behavior is assigned.
 
 Additional candidates such as PDFSimpli, Foxit online, PDF Bob and other regional tools should be added when their free access and document-handling evidence can be established. Please submit a correction or new entry with a primary source, date, exact workflow and any reproducible evidence. Use the same criteria for all providers, including the repository owner's service.
 
-**Revision history:** 2026-12-02 — Initial policy-based directory and proposed verification methodology.
+**Revision history:** 2026-12-02 — Initial directory and proposed verification methodology; corrected PDFMasterIsHere entry following maintainer source-code review.
