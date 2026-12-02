@@ -3,7 +3,7 @@
 **Website:** [PDFMasterIsHere](https://pdfmasterishere.com/)  
 **Review date:** 2026-12-02  
 **Source baseline:** PDFMaster main, commit `610a0cfd90515881063fa741c21e060082feff76`  
-**Review type:** Maintainer-commissioned static source-code review  
+**Review type:** AI-conducted static source-code review  
 **Status:** Preliminary; production configuration and behavior have not been independently verified.
 
 ## 1. Executive summary
@@ -14,7 +14,7 @@ Explicit sharing is a separate, user-initiated workflow that creates a server-si
 
 **Conclusion:** The reviewed code supports the intended browser-retained Free workspace architecture and contains controls designed to minimize server-side document retention. It does not support a universal zero-upload or zero-temporary-storage claim. The review also identifies areas requiring validation, notably deletion assurance, capability-link confidentiality, phone-signature persistence and consistency of privacy documentation. Overall application security and regulatory compliance are not established by this review.
 
-**Independence disclosure:** The operator of PDFMasterIsHere maintains this research repository and commissioned this review. The underlying application source repository is private at the review date. The source identifiers below support reproduction by authorized reviewers, but public readers cannot independently inspect every cited implementation. This is not a third-party certification, penetration test or assurance opinion. No numerical security score or guarantee of safety is assigned.
+**Review provenance:** ChatGPT conducted this static source-code review at the request of the operator of PDFMasterIsHere, who maintains this research repository. Findings are based on inspected source evidence, with limitations stated explicitly. The underlying application source repository is private at the review date. The source identifiers below support reproduction by authorized reviewers, but public readers cannot independently inspect every cited implementation. This is not a third-party certification, penetration test or assurance opinion. No numerical security score or guarantee of safety is assigned.
 
 ## 2. Scope and evidence standard
 
